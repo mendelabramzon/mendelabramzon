@@ -1,9 +1,9 @@
 ### Hi, I'm Ivan
 
-Mathematician (Padova), based in Torino. I write network nodes, market-data systems and tools for maths and
-engineering. I like programs that can prove their answer.
+I work across mathematics, physics, quantitative research and robotics. I write network nodes, market-data systems
+and engineering tools, and I like programs that can prove their answer.
 
-**Now: [cochain](https://cochain.cc)**. It listens to Hyperliquid from Tokyo and turns raw bytes into something a
+**Now: [cochain](https://cochain.cc)**. It listens to Hyperliquid's network and turns raw bytes into something a
 person or a model can read. This is what it heard last:
 
 <!-- cochain:start -->
@@ -18,6 +18,8 @@ traded in 1 min: $135K ($174K is usual), takers bought 12%, largest order sold $
 
 - [evm-shard](https://github.com/mendelabramzon/evm-shard): an Ethereum node for only the contracts you choose.
   372 contracts in 590 MB, each block proved about 170 ms after it is heard.
+- [drone-forge](https://github.com/mendelabramzon/drone-forge): a drone design compiler. Mission in, buildable
+  project out, checked by physics on the way.
 - [epublic](https://github.com/mendelabramzon/epublic): turns scanned maths books into EPUBs with real formulas,
   all on your Mac.
 - [NoTouch](https://mendelabramzon.github.io/notouch/): tells you to stop touching your face. iPhone and Mac.
