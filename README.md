@@ -8,9 +8,9 @@ person or a model can read. This is what it heard last:
 
 <!-- cochain:start -->
 ```text
-HYPE perp on Hyperliquid, 2026-12-30 23:34:36 UTC
-bid 66.038 ask 66.039, spread 0.2 bp; 10 s -3 bp, 1 min -10 bp, 5 min +1.7 bp; day +2.0%
-traded in 1 min: $31K ($92K is usual), takers bought 25%, largest order sold $8.1K
+HYPE perp on Hyperliquid, 2026-12-31 06:10:13 UTC
+bid 70.107 ask 70.112, spread 0.7 bp; 10 s -1.9 bp, 1 min -2.4 bp, 5 min +17 bp; day +6.6%
+traded in 1 min: $41K ($105K is usual), takers bought 29%, largest order sold $18K
 ```
 <!-- cochain:end -->
 
